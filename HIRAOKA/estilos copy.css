@@ -1,0 +1,23 @@
+.banner {
+    background-color: #ff1476; 
+    text-align: center;
+    padding: 15px 10px;
+    margin: 0;
+}
+
+.banner h2 {
+    color: white; 
+    font-family: Arial, sans-serif; 
+    font-size: 18px;
+    font-weight: normal;
+    margin: 0;
+}
+
+.resaltado {
+    color: yellow;
+    font-weight: bold;
+}
+
+.Inicio{
+    display: flexbox;
+}
